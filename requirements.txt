@@ -1,0 +1,9 @@
+fastapi>=0.115.6
+uvicorn[standard]>=0.34.0
+sqlalchemy>=2.0.36
+pydantic[email]>=2.10.4
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.1
+google-genai>=1.0.0
+python-multipart>=0.0.20
+psycopg2-binary>=2.9.12   # Postgres driver (Neon/Render); works on Python 3.14
